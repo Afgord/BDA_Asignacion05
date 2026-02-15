@@ -1,0 +1,52 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-classpath
+'C:/Users/Afgord/.m2/repository/com/mysql/mysql-connector-j/9.4.0/mysql-connector-j-9.4.0.jar;C:/Users/Afgord/.m2/repository/com/google/protobuf/protobuf-java/4.31.1/protobuf-java-4.31.1.jar'
+-encoding
+'UTF-8'
+-protected
+--release
+25
+-sourcepath
+'C:/Users/Afgord/Documents/NetBeansProjects/EcoActivistas/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Afgord/Documents/NetBeansProjects/EcoActivistas/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'EcoActivistas 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'EcoActivistas 1.0-SNAPSHOT API'
+com.mycompany.ecoactivistas
+config
+controller
+dao
+interfaces
+model
+C:\Users\Afgord\.m2\repository\com\mysql\mysql-connector-j\9.4.0\mysql-connector-j-9.4.0.jar = 1771039335803
+C:\Users\Afgord\.m2\repository\com\google\protobuf\protobuf-java\4.31.1\protobuf-java-4.31.1.jar = 1771039335904
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\src\main\java = 1771039943659
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\allclasses-index.html = 1771172585427
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\allpackages-index.html = 1771172585431
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\element-list = 1771172585127
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\help-doc.html = 1771172585497
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\index-all.html = 1771172585484
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\index.html = 1771172585393
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\member-search-index.js = 1771172585447
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\module-search-index.js = 1771172585434
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\overview-summary.html = 1771172585491
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\overview-tree.html = 1771172585384
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\package-search-index.js = 1771172585437
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\search.html = 1771172585488
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\tag-search-index.js = 1771172585449
+C:\Users\Afgord\Documents\NetBeansProjects\EcoActivistas\target\reports\apidocs\type-search-index.js = 1771172585441
